@@ -10,10 +10,10 @@ Release page: https://github.com/Saifbro01/rail-ticket-finder-bd/releases/tag/v9
 
 ## What is new in v9
 
-- The complete extension interface is now in English only.
-- Voice alerts now use English.
-- The command box uses English examples and English understood-result text.
-- Notifications, history, refund-pattern messages, passenger-autofill messages, and status messages are in English.
+- Added an English / বাংলা language switch. English is the default language.
+- Bangla uses proper Bangla script throughout the interface, not Banglish.
+- The selected language also controls voice alerts, notifications, status messages, history, refund-pattern messages, and passenger-autofill messages.
+- The command box accepts English and Bangla-script commands.
 - All existing ticket-search and Agent Mode features remain available.
 
 ## Main features
@@ -25,10 +25,11 @@ Release page: https://github.com/Saifbro01/rail-ticket-finder-bd/releases/tag/v9
 - By default, Agent Mode tries Quasba and stations before Quasba, because a ticket from an earlier station covers boarding at Quasba.
 - Stations after Quasba are optional and clearly marked as risky.
 - Narsingdi is never tried because it is too far beyond Quasba.
-- Sound, English voice, browser notification, and badge alerts when seats are found.
+- Sound, localized voice, browser notification, and badge alerts when seats are found.
 - Opens the official ticket page and highlights available seats. It does not select seats, book, or pay for you.
 - Smart ranking using class, seat count, distance, fare, fare per kilometre, budget, and preferred travel time.
-- English command box, for example: `Quasba to Dhaka, 3 S_CHAIR seats, cheapest, morning, 1 January, budget 1500`
+- English and Bangla command box. English example: `Quasba to Dhaka, 3 S_CHAIR seats, cheapest, morning, 1 January, budget 1500`
+- Bangla example: `কসবা থেকে ঢাকা, ৩টি S_CHAIR আসন, সবচেয়ে সস্তা, সকাল, ১ জানুয়ারি, বাজেট ১৫০০`
 - Presets and up to six saved watches.
 - Passenger name and mobile autofill only. National ID, one-time codes, CAPTCHA, and payment details are never saved or filled.
 - Seat-open history and refund-pattern learning from your own previous matches.
@@ -50,11 +51,12 @@ Release page: https://github.com/Saifbro01/rail-ticket-finder-bd/releases/tag/v9
 1. Open https://eticket.railway.gov.bd/ and log in with your own account.
 2. Keep the eticket tab open.
 3. Open the Rail Ticket Finder BD extension.
-4. For a one-time search, choose the route, date, and class, then click **Find available ticket**.
-5. For automatic watching, set the Agent Mode date range, seats needed, check interval, maximum distance, time preference, seat mode, and optional budget.
-6. Click **Start agent**.
-7. When matching seats are found, the extension alerts you and opens the official ticket page.
-8. Review the train, station, date, class, seats, and fare carefully, then complete the booking and payment manually on the official website.
+4. Choose **English** or **বাংলা** from the language switch at the top. English is selected by default, and your choice is saved.
+5. For a one-time search, choose the route, date, and class, then click **Find available ticket**.
+6. For automatic watching, set the Agent Mode date range, seats needed, check interval, maximum distance, time preference, seat mode, and optional budget.
+7. Click **Start agent**.
+8. When matching seats are found, the extension alerts you and opens the official ticket page.
+9. Review the train, station, date, class, seats, and fare carefully, then complete the booking and payment manually on the official website.
 
 Keep your computer awake and stay logged in to the eticket website while Agent Mode is running.
 
@@ -78,7 +80,7 @@ If you plan to board at Quasba, a ticket bought from a station before Quasba cov
 
 ### v9.0.0
 
-- Converted the complete interface, alerts, voice messages, command examples, history text, and documentation to English only.
+- Added an English / বাংলা language switch with English as the default. Bangla uses proper Bangla script, including localized alerts, voice messages, commands, history, and status text.
 
 ### v8.0.0
 
