@@ -4,9 +4,9 @@ A Chrome and Brave extension that helps you find available Bangladesh Railway ti
 
 ## Direct download
 
-**[Download Rail Ticket Finder BD v14](https://github.com/Saifbro01/rail-ticket-finder-bd/releases/download/v14/rail-ticket-finder-v14.zip)**
+**[Download Rail Ticket Finder BD v15](https://github.com/Saifbro01/rail-ticket-finder-bd/releases/download/v15/rail-ticket-finder-v15.zip)**
 
-Release page: https://github.com/Saifbro01/rail-ticket-finder-bd/releases/tag/v14
+Release page: https://github.com/Saifbro01/rail-ticket-finder-bd/releases/tag/v15
 
 ## What is new in v9
 
